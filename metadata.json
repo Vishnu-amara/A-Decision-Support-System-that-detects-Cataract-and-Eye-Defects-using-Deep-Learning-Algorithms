@@ -1,0 +1,5 @@
+{
+  "name": "OphthalmoAI - General Eye Disorder Detection",
+  "description": "A hybrid medical imaging tool using Gemini 2.0 Flash for primary multimodal analysis of Cataracts, Glaucoma, and Refractive Errors, backed by a user-trainable local SVM validator.",
+  "requestFramePermissions": []
+}
